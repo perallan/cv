@@ -421,6 +421,8 @@ a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; }
   color: #fff;
   border-color: transparent;
 }
+.adb-abbr { font-size: .75em; opacity: .65; }
+
 .sidebar-card--adb {
   color: #fff;
   border-color: rgb(255 255 255 / .12);
